@@ -3,21 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>V10 Construction — 12218 Sarazen Pl. Project Tracker</title>
+<title>V10 Construction -- 12218 Sarazen Pl. Project Tracker</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;background:#f5f5f0;color:#1a1a1a;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;background:#f5f5f0;color:#1a1a1a}
 #header{background:#1B3A6B;color:#fff;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,0.2)}
-#header h1{font-size:15px;font-weight:600;letter-spacing:0.01em}
-#header .sub{font-size:12px;opacity:0.7;margin-top:2px}
 #header .logo{font-size:18px;font-weight:700;color:#E87722;letter-spacing:0.05em}
+#header .sub{font-size:12px;opacity:0.7;margin-top:2px}
 #header .contact{font-size:11px;opacity:0.7;text-align:right}
 #toolbar{background:#fff;border-bottom:1px solid #ddd;padding:10px 24px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;position:sticky;top:57px;z-index:90}
 #toolbar select,#toolbar button{font-size:12px;padding:5px 12px;border-radius:6px;border:1px solid #ccc;background:#fff;color:#1a1a1a;cursor:pointer}
 #toolbar button{background:#1B3A6B;color:#fff;border-color:#1B3A6B}
 #toolbar button:hover{background:#E87722;border-color:#E87722}
 #toolbar button.sec{background:#fff;color:#1B3A6B;border-color:#1B3A6B}
-#toolbar button.sec:hover{background:#f0f3f8}
 .legend{display:flex;flex-wrap:wrap;gap:12px;padding:10px 24px;background:#fafafa;border-bottom:1px solid #eee}
 .li{display:flex;align-items:center;gap:5px;font-size:11px;color:#555}
 .ld{width:12px;height:12px;border-radius:3px;flex-shrink:0}
@@ -27,15 +25,15 @@ table{border-collapse:collapse;min-width:100%}
 .hr th{position:sticky;top:0;z-index:20;background:#f0f2f5;border-bottom:2px solid #ddd;font-size:10px;font-weight:600;color:#555;white-space:nowrap;padding:4px;text-align:center}
 .hr th.tc{text-align:left;position:sticky;left:0;z-index:30;min-width:210px;max-width:210px;background:#f0f2f5}
 .hr th.wc{text-align:left;min-width:78px;max-width:78px;position:sticky;left:210px;z-index:30;background:#f0f2f5}
-.ph td{font-size:11px;font-weight:600;padding:5px 10px;cursor:pointer;letter-spacing:0.02em}
+.ph td{font-size:11px;font-weight:600;padding:5px 10px;cursor:pointer}
 .tr td{border-bottom:1px solid #f0f0f0;font-size:11px;padding:2px 4px;white-space:nowrap;vertical-align:middle}
 .tr:hover td{background:#f8f9fc!important}
 .tn{position:sticky;left:0;z-index:10;background:#fff;min-width:210px;max-width:210px;white-space:normal;line-height:1.35;padding:4px 8px;font-size:11px}
 .tr:hover .tn,.tr:hover .wh{background:#f8f9fc!important}
 .wh{position:sticky;left:210px;z-index:10;background:#fff;min-width:78px;max-width:78px;color:#777;font-size:10px;padding:2px 6px;overflow:hidden;text-overflow:ellipsis}
 .dc{min-width:34px;max-width:34px;padding:0;position:relative;height:24px;border-left:1px solid #f0f0f0}
-.bar{position:absolute;top:4px;height:16px;border-radius:3px;opacity:0.88;cursor:pointer;min-width:3px;transition:opacity 0.1s,transform 0.1s}
-.bar:hover{opacity:1;transform:scaleY(1.08);z-index:5}
+.bar{position:absolute;top:4px;height:16px;border-radius:3px;opacity:0.88;cursor:pointer;min-width:3px}
+.bar:hover{opacity:1;z-index:5}
 .ms{position:absolute;top:6px;width:12px;height:12px;transform:rotate(45deg);background:#E24B4A;border-radius:2px;cursor:pointer;z-index:5}
 .today-col{background:#fff5f5}
 .today-hdr{color:#E24B4A!important;font-weight:700!important}
@@ -43,387 +41,291 @@ table{border-collapse:collapse;min-width:100%}
 .stat{background:#f5f6f8;border-radius:8px;padding:8px 16px;min-width:110px;text-align:center}
 .stat-n{font-size:20px;font-weight:600;color:#1B3A6B}
 .stat-l{font-size:11px;color:#777;margin-top:2px}
-.stat.green .stat-n{color:#639922}
-.stat.blue .stat-n{color:#185FA5}
-.stat.orange .stat-n{color:#E87722}
-footer{background:#1B3A6B;color:rgba(255,255,255,0.7);text-align:center;padding:12px;font-size:11px;margin-top:0}
+.stat.green .stat-n{color:#639922}.stat.blue .stat-n{color:#185FA5}.stat.orange .stat-n{color:#E87722}
+footer{background:#1B3A6B;color:rgba(255,255,255,0.7);text-align:center;padding:12px;font-size:11px}
 footer a{color:#E87722;text-decoration:none}
 </style>
 </head>
 <body>
-
 <div id="header">
-  <div>
-    <div class="logo">V10 CONSTRUCTION</div>
-    <div class="sub">Project Tracker &nbsp;|&nbsp; 12218 Sarazen Pl., Los Angeles, CA &nbsp;|&nbsp; Contract NTE $280,000</div>
-  </div>
-  <div class="contact">
-    <div style="color:#E87722;font-weight:600;font-size:13px">www.v10construction.com</div>
-    <div>(818) 369-7706</div>
-    <div>Start Date: May 1, 2026</div>
-  </div>
+  <div><div class="logo">V10 CONSTRUCTION</div><div class="sub">Project Tracker &nbsp;|&nbsp; 12218 Sarazen Pl., Los Angeles, CA &nbsp;|&nbsp; 16-Week Schedule</div></div>
+  <div class="contact"><div style="color:#E87722;font-weight:600;font-size:13px">www.v10construction.com</div><div>(818) 369-7706</div><div>Start: May 1, 2026</div></div>
 </div>
-
 <div class="stats" id="stats"></div>
-
 <div id="toolbar">
   <select id="pf" onchange="render()"><option value="all">All phases</option></select>
-  <select id="sf" onchange="render()">
-    <option value="all">All statuses</option>
-    <option value="Pending">Pending</option>
-    <option value="In Progress">In Progress</option>
-    <option value="Complete">Complete</option>
-  </select>
+  <select id="sf" onchange="render()"><option value="all">All statuses</option><option value="Pending">Pending</option><option value="In Progress">In Progress</option><option value="Complete">Complete</option></select>
   <button class="sec" onclick="ea()">Expand all</button>
   <button class="sec" onclick="ca()">Collapse all</button>
-  <span style="font-size:11px;color:#888;margin-left:8px">Click any task bar to update status &nbsp;|&nbsp; Click phase row to collapse</span>
+  <span style="font-size:11px;color:#888;margin-left:8px">Click bar to update status &nbsp;|&nbsp; Click phase to collapse</span>
 </div>
-
 <div class="legend" id="leg"></div>
-<div id="gantt-wrap">
-  <div id="gs"><table id="gt"></table></div>
-</div>
-
-<footer>
-  V10 Construction &nbsp;|&nbsp; CSLB #993485 &nbsp;|&nbsp; <a href="https://www.v10construction.com">www.v10construction.com</a> &nbsp;|&nbsp; (818) 369-7706 &nbsp;|&nbsp; Los Angeles, California
-</footer>
-
+<div id="gantt-wrap"><div id="gs"><table id="gt"></table></div></div>
+<footer>V10 Construction &nbsp;|&nbsp; CSLB #993485 &nbsp;|&nbsp; <a href="https://www.v10construction.com">www.v10construction.com</a> &nbsp;|&nbsp; (818) 369-7706 &nbsp;|&nbsp; Los Angeles, California</footer>
 <script>
-const START_DATE=new Date(2026,4,1);
-const TODAY=new Date(2026,4,1);
+const START_DATE=new Date(2026,4,1),TODAY=new Date(2026,4,1);
 function addDays(d,n){const r=new Date(d);r.setDate(r.getDate()+n);return r;}
-function weekLabel(w){const d=addDays(START_DATE,w*7);return(d.getMonth()+1)+'/'+(d.getDate());}
+function weekLabel(w){const d=addDays(START_DATE,w*7);return(d.getMonth()+1)+"/"+(d.getDate());}
 function todayWeek(){return(TODAY-START_DATE)/(1000*60*60*24*7);}
-
-const MIN_W=-4,MAX_W=18;
-const PH=[
-  {id:"pre",label:"Pre-Construction",color:"#666660"},
-  {id:"p1",label:"Phase 1 — Demolition",color:"#D85A30"},
-  {id:"p2",label:"Phase 2 — Rough Framing",color:"#BA7517"},
-  {id:"p3",label:"Phase 3 — Rough MEP",color:"#185FA5"},
-  {id:"p4",label:"Phase 4 — Insulation & Waterproofing",color:"#0F6E56"},
-  {id:"p5",label:"Phase 5 — Drywall",color:"#534AB7"},
-  {id:"p6",label:"Phase 6 — Flooring",color:"#1D9E75"},
-  {id:"p7",label:"Phase 7 — Tile (all bathrooms)",color:"#D4537E"},
-  {id:"p8",label:"Phase 8 — Windows & Doors",color:"#3C3489"},
-  {id:"p9",label:"Phase 9 — Millwork & Cabinetry",color:"#639922"},
-  {id:"p10",label:"Phase 10 — Interior Painting",color:"#7F77DD"},
-  {id:"p11",label:"Phase 11 — Exterior Painting",color:"#1D9E75"},
-  {id:"p12",label:"Phase 12 — MEP Trim-Out",color:"#378ADD"},
-  {id:"p13",label:"Phase 13 — Wood Ceiling Refinish",color:"#EF9F27"},
-  {id:"p14",label:"Phase 14 — Punch List & Closeout",color:"#E24B4A"},
-];
-
+const MIN_W=-4,MAX_W=16;
+const PH=[{id:"pre",label:"Pre-Construction",color:"#666660"},{id:"p1",label:"Phase 1 -- Demolition",color:"#D85A30"},{id:"p2",label:"Phase 2 -- Rough Framing",color:"#BA7517"},{id:"p3",label:"Phase 3 -- Rough MEP",color:"#185FA5"},{id:"p4",label:"Phase 4 -- Waterproofing",color:"#0F6E56"},{id:"p5",label:"Phase 5 -- Drywall",color:"#534AB7"},{id:"p6",label:"Phase 6 -- Flooring",color:"#1D9E75"},{id:"p7",label:"Phase 7 -- Tile",color:"#D4537E"},{id:"p8",label:"Phase 8 -- Windows & Doors",color:"#3C3489"},{id:"p9",label:"Phase 9 -- Millwork",color:"#639922"},{id:"p10",label:"Phase 10 -- Interior Paint",color:"#7F77DD"},{id:"p11",label:"Phase 11 -- Exterior Paint",color:"#5DCAA5"},{id:"p12",label:"Phase 12 -- MEP Trim-Out",color:"#378ADD"},{id:"p13",label:"Phase 13 -- Wood Ceiling",color:"#EF9F27"},{id:"p14",label:"Phase 14 -- Punch List & Close",color:"#E24B4A"}];
 const TASKS=[
-  {ph:"pre",n:"Execute contract & collect mobilization deposit",w:"Owner + V10",s:-4,d:0.3,ms:true},
-  {ph:"pre",n:"Issue notice to proceed to all subcontractors",w:"V10 Super",s:-4,d:0.3},
-  {ph:"pre",n:"Order windows — 4-8 week lead time",w:"V10 + Owner",s:-4,d:0.3,cr:true},
-  {ph:"pre",n:"Order kitchen cabinetry — 4-6 week lead time",w:"V10 + Owner",s:-4,d:0.3,cr:true},
-  {ph:"pre",n:"Order glass patio doors — 3-5 week lead time",w:"V10",s:-4,d:0.3,cr:true},
-  {ph:"pre",n:"Order front entry door — 2-4 week lead",w:"V10",s:-4,d:0.3},
-  {ph:"pre",n:"Owner provides signed & stamped SE drawings",w:"Owner / SE",s:-3,d:0.5,cr:true},
-  {ph:"pre",n:"V10 reviews structural drawings with superintendent",w:"V10 Super",s:-3,d:0.5},
-  {ph:"pre",n:"Confirm site access — keys, alarm codes, hours",w:"Owner + V10",s:-3,d:0.3},
-  {ph:"pre",n:"All material selections — showroom visits",w:"Owner",s:-3,d:1.5},
-  {ph:"pre",n:"Confirm all kitchen fixture & appliance specs",w:"Owner",s:-2,d:0.5},
-  {ph:"pre",n:"Confirm master bath: walk-in shower vs. freestanding tub",w:"Owner",s:-2,d:0.3,cr:true},
-  {ph:"pre",n:"Confirm all paint colors — interior & exterior",w:"Owner",s:-2,d:0.3},
-  {ph:"pre",n:"Confirm wood ceiling stain color & sheen level",w:"Owner",s:-2,d:0.3},
-  {ph:"pre",n:"Order closet systems — 2-3 week lead",w:"V10",s:-1,d:0.3},
-  {ph:"pre",n:"Order heated floor system — master bath",w:"V10",s:-1,d:0.3},
-  {ph:"pre",n:"Site walk-through with all lead trades",w:"V10",s:-1,d:0.3},
-  {ph:"pre",n:"Owner removes all personal items & furniture",w:"Owner",s:-1,d:0.5},
-  {ph:"pre",n:"Deliver site protection & temporary facilities",w:"V10",s:-1,d:0.3},
-  {ph:"p1",n:"Deliver dumpster #1 & establish site",w:"V10",s:0,d:0.2},
-  {ph:"p1",n:"Protect all surfaces not being demoed",w:"V10",s:0,d:0.3},
-  {ph:"p1",n:"Install temporary shoring at all column locations",w:"V10 Struct",s:0,d:1,cr:true},
-  {ph:"p1",n:"Photograph all existing conditions",w:"V10 Super",s:0,d:0.2},
-  {ph:"p1",n:"Demo non-structural partition walls per floor plan",w:"V10 Framing",s:0.3,d:2},
-  {ph:"p1",n:"Demo kitchen cabinets, counters & backsplash",w:"V10",s:0.3,d:1},
-  {ph:"p1",n:"Disconnect & cap kitchen plumbing",w:"V10 Plumb",s:0.3,d:0.5},
-  {ph:"p1",n:"Demo Bathroom #1 — tile, fixtures & vanity",w:"V10",s:0.3,d:1},
-  {ph:"p1",n:"Demo Bathroom #2 Master — tile & fixtures",w:"V10",s:0.5,d:2},
-  {ph:"p1",n:"Remove existing flooring — ground floor",w:"V10",s:0.3,d:1},
-  {ph:"p1",n:"Remove existing flooring — upper floor",w:"V10",s:0.7,d:1},
-  {ph:"p1",n:"Remove load-bearing columns & pillars",w:"V10 Struct",s:1.3,d:1,cr:true},
-  {ph:"p1",n:"Dumpster pull #1 — all demo debris",w:"V10",s:1.8,d:0.2},
-  {ph:"p2",n:"Install steel beams / LVL headers at column locations",w:"V10 Struct",s:2,d:2,cr:true},
-  {ph:"p2",n:"SE sign-off on beam installation",w:"SE",s:2.5,d:0.5,cr:true},
-  {ph:"p2",n:"Layout new partitions — snap chalk lines",w:"V10 Framing",s:2.5,d:0.3},
-  {ph:"p2",n:"Frame new interior partition walls — ground floor",w:"V10 Framing",s:2.7,d:2},
-  {ph:"p2",n:"Frame new bathroom addition walls & partition",w:"V10 Framing",s:2.8,d:1.5},
-  {ph:"p2",n:"Frame all new door openings",w:"V10 Framing",s:3,d:1},
-  {ph:"p2",n:"Frame all new window openings",w:"V10 Framing",s:3.2,d:1},
-  {ph:"p2",n:"Install all blocking & backing (cabinets, fixtures)",w:"V10 Framing",s:3.3,d:1.5,cr:true},
-  {ph:"p2",n:"Install shower niche & accessory backing",w:"V10 Framing",s:3.5,d:0.5},
-  {ph:"p2",n:"Frame ceiling patches at removed column locations",w:"V10 Framing",s:3.3,d:1},
-  {ph:"p2",n:"Framing inspection walk-through",w:"V10 Super",s:3.9,d:0.2},
-  {ph:"p3",n:"Rough plumbing — new bathroom addition",w:"V10 Plumb",s:4,d:2,cr:true},
-  {ph:"p3",n:"Rough plumbing — Bathroom #1 relocations",w:"V10 Plumb",s:4,d:1},
-  {ph:"p3",n:"Rough plumbing — Bathroom #2 Master",w:"V10 Plumb",s:4.3,d:1.5,cr:true},
-  {ph:"p3",n:"Rough plumbing — kitchen sink & dishwasher",w:"V10 Plumb",s:4.3,d:0.5},
-  {ph:"p3",n:"Pressure test all rough plumbing",w:"V10 Plumb",s:4.8,d:0.3},
-  {ph:"p3",n:"Rough electrical — new bathroom addition",w:"V10 Elec",s:4.3,d:1},
-  {ph:"p3",n:"Rough electrical — Bathroom #1",w:"V10 Elec",s:4.7,d:0.5},
-  {ph:"p3",n:"Rough electrical — Bathroom #2 Master",w:"V10 Elec",s:4.7,d:1},
-  {ph:"p3",n:"Rough electrical — kitchen appliance circuits",w:"V10 Elec",s:5,d:1.5,cr:true},
-  {ph:"p3",n:"Rough electrical — all lighting circuits, ground floor",w:"V10 Elec",s:5.2,d:1.5},
-  {ph:"p3",n:"Rough electrical — all lighting circuits, upper floor",w:"V10 Elec",s:5.7,d:1},
-  {ph:"p3",n:"Update electrical panel — all new circuits",w:"V10 Elec",s:6,d:0.5},
-  {ph:"p3",n:"MEP rough-in inspection with owner",w:"V10 + Owner",s:6.3,d:0.5,ms:true},
-  {ph:"p3",n:"Address all MEP inspection corrections",w:"V10",s:6.5,d:0.3},
-  {ph:"p3",n:"DRAW 1 MILESTONE",w:"Owner + V10",s:6.8,d:0.1,ms:true},
-  {ph:"p4",n:"Insulation — all new partition walls, ground floor",w:"V10",s:7,d:1},
-  {ph:"p4",n:"Insulation — new bathroom addition walls",w:"V10",s:7,d:0.5},
-  {ph:"p4",n:"Waterproofing membrane — Bathroom #1",w:"V10 Tile",s:7.2,d:1,cr:true},
-  {ph:"p4",n:"Cement board — Bathroom #1 shower walls",w:"V10 Tile",s:7.4,d:0.5},
-  {ph:"p4",n:"Waterproofing membrane — Bathroom #2 Master",w:"V10 Tile",s:7.4,d:1},
-  {ph:"p4",n:"Cement board — Bathroom #2 Master",w:"V10 Tile",s:7.6,d:0.5},
-  {ph:"p4",n:"Waterproofing membrane — new bathroom addition",w:"V10 Tile",s:7.8,d:1},
-  {ph:"p4",n:"All WP membranes cure — 48 hour minimum",w:"V10 Tile",s:8.3,d:0.5,cr:true},
-  {ph:"p5",n:"Hang drywall — GF partition walls (5/8 in. Type X)",w:"V10 DW",s:7,d:2},
-  {ph:"p5",n:"Hang drywall — new bathroom addition",w:"V10 DW",s:7.2,d:1},
-  {ph:"p5",n:"Hang drywall — upper floor",w:"V10 DW",s:7.5,d:1},
-  {ph:"p5",n:"Patch drywall at all removed column locations",w:"V10 DW",s:7.5,d:1.5},
-  {ph:"p5",n:"Install corner bead & control joints",w:"V10 DW",s:8,d:0.5},
-  {ph:"p5",n:"Tape & bed — Coat 1 (tape coat)",w:"V10 DW",s:8.3,d:2},
-  {ph:"p5",n:"Coat 1 dry time — 24 hour minimum",w:"V10 DW",s:8.8,d:0.3},
-  {ph:"p5",n:"Tape & bed — Coat 2 (fill coat)",w:"V10 DW",s:9,d:1.5},
-  {ph:"p5",n:"Coat 2 dry time — 24 hour minimum",w:"V10 DW",s:9.5,d:0.3},
-  {ph:"p5",n:"Tape & bed — Coat 3 (finish coat)",w:"V10 DW",s:9.7,d:2},
-  {ph:"p5",n:"Sand all drywall — 120 then 150 grit",w:"V10 DW",s:10.3,d:1.5},
-  {ph:"p5",n:"Skim coat all existing surfaces being painted",w:"V10 DW",s:10.5,d:1.5},
-  {ph:"p5",n:"Texture matching — ceilings & walls throughout",w:"V10 DW",s:11,d:2},
-  {ph:"p5",n:"Final drywall inspection walk-through",w:"V10 Super",s:11.7,d:0.3},
-  {ph:"p6",n:"Confirm flooring delivery on-site",w:"V10",s:11,d:0.2,cr:true},
-  {ph:"p6",n:"Acclimate flooring on-site — 48 hour minimum",w:"V10",s:11,d:0.5,cr:true},
-  {ph:"p6",n:"Inspect & prep subfloor — grind highs, fill lows",w:"V10 Floor",s:11,d:1.5},
-  {ph:"p6",n:"Apply leveling compound; allow full cure",w:"V10 Floor",s:11.3,d:1},
-  {ph:"p6",n:"Confirm flooring direction with owner",w:"V10 + Owner",s:11.5,d:0.2},
-  {ph:"p6",n:"Install flooring — ground floor main areas",w:"V10 Floor",s:11.7,d:2},
-  {ph:"p6",n:"Install flooring — ground floor remaining areas",w:"V10 Floor",s:12.3,d:1.5},
-  {ph:"p6",n:"Install flooring — upper floor",w:"V10 Floor",s:12.7,d:2},
-  {ph:"p6",n:"Install all base shoe & quarter round",w:"V10 Floor",s:13.5,d:1},
-  {ph:"p6",n:"Install all transition strips",w:"V10 Floor",s:13.8,d:0.5},
-  {ph:"p6",n:"Apply seal coat — 3 applications (24 hr cure each)",w:"V10 Floor",s:14,d:1},
-  {ph:"p7",n:"Confirm all tile on-site — check dye lot consistency",w:"V10 Tile",s:11,d:0.3,cr:true},
-  {ph:"p7",n:"Bath #1 — dry lay floor tile; confirm layout with owner",w:"V10 Tile",s:11.2,d:0.5},
-  {ph:"p7",n:"Bath #1 — set floor tile (thinset, level, spacers)",w:"V10 Tile",s:11.5,d:1},
-  {ph:"p7",n:"Bath #1 — floor tile cure — 24 hours",w:"V10 Tile",s:12,d:0.3},
-  {ph:"p7",n:"Bath #1 — set shower wall tile",w:"V10 Tile",s:12,d:1.5},
-  {ph:"p7",n:"Bath #1 — grout all tile surfaces",w:"V10 Tile",s:12.8,d:0.5},
-  {ph:"p7",n:"Bath #1 — grout cure & seal — 48-72 hours",w:"V10 Tile",s:13,d:0.7},
-  {ph:"p7",n:"Bath #2 Master — dry lay floor tile",w:"V10 Tile",s:12.5,d:0.5},
-  {ph:"p7",n:"Bath #2 Master — set floor tile",w:"V10 Tile",s:12.7,d:1.5},
-  {ph:"p7",n:"Bath #2 Master — set shower/tub surround tile",w:"V10 Tile",s:13.2,d:2,cr:true},
-  {ph:"p7",n:"Bath #2 Master — decorative niche tile",w:"V10 Tile",s:14.3,d:0.5},
-  {ph:"p7",n:"Bath #2 Master — grout all surfaces",w:"V10 Tile",s:14.5,d:1},
-  {ph:"p7",n:"Bath #2 Master — grout cure & seal",w:"V10 Tile",s:14.8,d:0.7},
-  {ph:"p7",n:"New bathroom — set floor & wall tile",w:"V10 Tile",s:14,d:1},
-  {ph:"p7",n:"New bathroom — grout & cure",w:"V10 Tile",s:14.5,d:1},
-  {ph:"p7",n:"All bathrooms — apply grout sealer",w:"V10 Tile",s:15.5,d:0.5},
-  {ph:"p8",n:"Confirm window delivery on-site; inspect all units",w:"V10",s:9.5,d:0.3},
-  {ph:"p8",n:"Remove & dispose all existing windows (18-22 units)",w:"V10 Windows",s:9.7,d:2},
-  {ph:"p8",n:"Install all new window units — flash, seal & wrap",w:"V10 Windows",s:10,d:3,cr:true},
-  {ph:"p8",n:"Interior sill & apron installation at all windows",w:"V10 Carp",s:11.5,d:1},
-  {ph:"p8",n:"Caulk all window perimeters interior & exterior",w:"V10",s:12,d:0.5},
-  {ph:"p8",n:"Remove & dispose existing front entry door",w:"V10",s:10,d:0.5},
-  {ph:"p8",n:"Install new front entry door — frame, level, seal",w:"V10 Carp",s:10.3,d:1.5},
-  {ph:"p8",n:"Install entry door hardware",w:"V10 Carp",s:11,d:0.5},
-  {ph:"p8",n:"Remove & dispose existing patio doors — 3 sets",w:"V10",s:10.5,d:1},
-  {ph:"p8",n:"Install new glass patio door units — all 3 sets",w:"V10 Carp",s:11,d:2,cr:true},
-  {ph:"p8",n:"Install patio door hardware & caulk all perimeters",w:"V10 Carp",s:12.5,d:0.5},
-  {ph:"p9",n:"Confirm cabinet delivery on-site; inspect all units",w:"V10 + Supp",s:9.5,d:0.3,cr:true},
-  {ph:"p9",n:"Locate studs & snap level reference lines",w:"V10 Mill",s:9.7,d:0.3},
-  {ph:"p9",n:"Install base cabinets — level, plumb & secure",w:"V10 Mill",s:9.8,d:2},
-  {ph:"p9",n:"Install upper cabinets — level, plumb & secure",w:"V10 Mill",s:10.5,d:1.5},
-  {ph:"p9",n:"Install kitchen island — secure to floor & level",w:"V10 Mill",s:11.3,d:1},
-  {ph:"p9",n:"Install all cabinet doors, drawers & adjust hinges",w:"V10 Mill",s:11.8,d:0.5},
-  {ph:"p9",n:"Install all cabinet hardware",w:"V10 Mill",s:12,d:0.3},
-  {ph:"p9",n:"Install under-cabinet LED lighting",w:"V10 Elec",s:12,d:0.5},
-  {ph:"p9",n:"Bath #1 — vanity & mirror installation",w:"V10 Mill",s:11,d:0.5},
-  {ph:"p9",n:"Bath #2 Master — double vanity & mirrors installation",w:"V10 Mill",s:11.2,d:0.5},
-  {ph:"p9",n:"New bath — vanity & mirror installation",w:"V10 Mill",s:11.3,d:0.5},
-  {ph:"p9",n:"COUNTERTOP TEMPLATE — fabricator measures all runs",w:"Fabricator",s:12.3,d:0.3,ms:true,cr:true},
-  {ph:"p9",n:"Countertop fabrication — off-site (7-10 business days)",w:"Fabricator",s:12.7,d:1.5},
-  {ph:"p9",n:"Countertop installation",w:"Fab + V10",s:14.2,d:0.5,cr:true},
-  {ph:"p9",n:"Caulk countertop to wall & cabinet joints",w:"V10",s:14.5,d:0.3},
-  {ph:"p9",n:"Kitchen backsplash tile — set, grout & cure",w:"V10 Tile",s:14.7,d:2},
-  {ph:"p9",n:"Master bedroom closet system installation",w:"V10 Mill",s:12,d:2},
-  {ph:"p9",n:"Bedroom #2 & #3 closet systems installation",w:"V10 Mill",s:12.7,d:2},
-  {ph:"p9",n:"DRAW 2 MILESTONE",w:"Owner + V10",s:14.8,d:0.1,ms:true},
-  {ph:"p10",n:"Prep all surfaces — sand, fill nail holes, caulk trim",w:"V10 Paint",s:11.5,d:1},
-  {ph:"p10",n:"Mask all floors, cabinets, windows & hardware",w:"V10 Paint",s:11.8,d:1},
-  {ph:"p10",n:"Prime all walls & ceilings — both floors",w:"V10 Paint",s:12.3,d:2},
-  {ph:"p10",n:"Walls Coat 1 — ground floor",w:"V10 Paint",s:12.8,d:1.5},
-  {ph:"p10",n:"Walls Coat 1 — upper floor",w:"V10 Paint",s:13,d:1.5},
-  {ph:"p10",n:"Walls Coat 2 — ground floor",w:"V10 Paint",s:13.3,d:1.5},
-  {ph:"p10",n:"Walls Coat 2 — upper floor",w:"V10 Paint",s:13.5,d:1.5},
-  {ph:"p10",n:"Ceilings — 2 coats, both floors",w:"V10 Paint",s:13.7,d:2},
-  {ph:"p10",n:"Trim, baseboard & door casings — 2 coats",w:"V10 Paint",s:14,d:2},
-  {ph:"p10",n:"All interior doors — 2 coats",w:"V10 Paint",s:14.2,d:2},
-  {ph:"p10",n:"Touch-up & detail paint throughout",w:"V10 Paint",s:14.8,d:1},
-  {ph:"p11",n:"Power wash 1st floor exterior envelope",w:"V10 Paint",s:13,d:0.5},
-  {ph:"p11",n:"Exterior surface prep — caulk all joints & cracks",w:"V10 Paint",s:13.3,d:1},
-  {ph:"p11",n:"Exterior prime coat — 1st floor all surfaces",w:"V10 Paint",s:13.7,d:1},
-  {ph:"p11",n:"Exterior body color — Coat 1, 1st floor",w:"V10 Paint",s:14,d:1},
-  {ph:"p11",n:"Exterior body color — Coat 2, 1st floor",w:"V10 Paint",s:14.3,d:1},
-  {ph:"p11",n:"Exterior trim, fascia & soffits",w:"V10 Paint",s:14.7,d:1},
-  {ph:"p11",n:"Paint front entry door & frame — accent color",w:"V10 Paint",s:15,d:0.5},
-  {ph:"p12",n:"Bath #1 — plumbing trim-out (faucet, toilet, shower)",w:"V10 Plumb",s:13,d:1},
-  {ph:"p12",n:"Bath #2 Master — plumbing trim-out",w:"V10 Plumb",s:13.3,d:1},
-  {ph:"p12",n:"Bath #2 Master — frameless glass shower door install",w:"Glass Sub",s:13.5,d:1},
-  {ph:"p12",n:"New bathroom — plumbing trim-out",w:"V10 Plumb",s:13.5,d:0.5},
-  {ph:"p12",n:"Kitchen — sink, faucet, dishwasher & disposal",w:"V10 Plumb",s:13.7,d:1},
-  {ph:"p12",n:"All bathrooms — GFCI outlets & exhaust fans",w:"V10 Elec",s:13.5,d:0.5},
-  {ph:"p12",n:"All bathrooms — light fixtures",w:"V10 Elec",s:13.8,d:0.5},
-  {ph:"p12",n:"Master bath — heated floor thermostat & test",w:"V10 Elec",s:14,d:0.5},
-  {ph:"p12",n:"Kitchen — outlets, switches & appliance connections",w:"V10 Elec",s:14,d:1},
-  {ph:"p12",n:"All lighting fixtures — both floors",w:"V10 Elec",s:14.3,d:1.5},
-  {ph:"p12",n:"Test all circuits, outlets, GFCI & exhaust fans",w:"V10 Elec",s:14.7,d:0.7},
-  {ph:"p12",n:"DRAW 3 MILESTONE",w:"Owner + V10",s:15,d:0.1,ms:true},
-  {ph:"p13",n:"Protect flooring in living & dining areas",w:"V10",s:14.5,d:0.3},
-  {ph:"p13",n:"Set up scaffolding / staging at ceiling height",w:"V10",s:14.7,d:0.5},
-  {ph:"p13",n:"Sand existing wood ceiling — living area",w:"V10",s:15,d:1.5},
-  {ph:"p13",n:"Sand existing wood ceiling — dining area",w:"V10",s:15.8,d:1},
-  {ph:"p13",n:"Vacuum & tack all sanded surfaces",w:"V10",s:16.5,d:0.3},
-  {ph:"p13",n:"Apply stain — Coat 1 (living & dining)",w:"V10",s:16.7,d:1},
-  {ph:"p13",n:"Stain dry time — 24 hour minimum",w:"V10",s:17.3,d:0.5},
-  {ph:"p13",n:"Apply topcoat / seal coat",w:"V10",s:17.7,d:1},
-  {ph:"p13",n:"Topcoat cure — 24 hours; remove staging",w:"V10",s:18.3,d:0.5},
-  {ph:"p14",n:"V10 internal punch list walk — all rooms all floors",w:"V10 Super",s:15,d:1},
-  {ph:"p14",n:"Paint touch-ups throughout",w:"V10 Paint",s:15.3,d:1},
-  {ph:"p14",n:"Caulk all tile-to-fixture transitions — all baths",w:"V10",s:15.3,d:0.5},
-  {ph:"p14",n:"Caulk all countertop, window & door perimeters",w:"V10",s:15.5,d:0.5},
-  {ph:"p14",n:"Install all bathroom accessories — all 3 baths",w:"V10",s:15.5,d:0.5},
-  {ph:"p14",n:"Adjust all doors, cabinets & drawers",w:"V10 Carp",s:15.8,d:0.5},
-  {ph:"p14",n:"Test all plumbing — run every faucet; check for leaks",w:"V10 Plumb",s:15.8,d:0.5},
-  {ph:"p14",n:"Test all electrical — every outlet, switch & fixture",w:"V10 Elec",s:16,d:0.5},
-  {ph:"p14",n:"Remove all tools, staging & remaining materials",w:"V10",s:16,d:1},
-  {ph:"p14",n:"Final deep clean — all rooms, all surfaces, all floors",w:"Cleaning Crew",s:16.3,d:1},
-  {ph:"p14",n:"Remove all surface protection & floor paper",w:"V10",s:16.7,d:0.3},
-  {ph:"p14",n:"OWNER FINAL WALKTHROUGH",w:"Owner + V10",s:17,d:1,ms:true},
-  {ph:"p14",n:"Address all owner punch list items",w:"V10",s:17.3,d:1},
-  {ph:"p14",n:"FINAL SIGN-OFF — SUBSTANTIAL COMPLETION",w:"Owner + V10",s:17.8,d:0.2,ms:true},
-  {ph:"p14",n:"Deliver all warranties & close-out documentation",w:"V10",s:18,d:0.5},
-  {ph:"p14",n:"Issue final lien waivers",w:"V10",s:18.3,d:0.5},
+  {ph:"pre",n:"Execute contract & collect mobilization deposit",w:"Owner + V10",s:-4,d:0.3,ms:true,cr:false},
+  {ph:"pre",n:"Issue notice to proceed to all subcontractors",w:"V10 Super",s:-4,d:0.3,ms:false,cr:false},
+  {ph:"pre",n:"Order windows -- 4-8 week lead time",w:"V10 + Owner",s:-4,d:0.3,ms:false,cr:true},
+  {ph:"pre",n:"Order kitchen cabinetry -- 4-6 week lead time",w:"V10 + Owner",s:-4,d:0.3,ms:false,cr:true},
+  {ph:"pre",n:"Order glass patio doors -- 3-5 week lead time",w:"V10",s:-4,d:0.3,ms:false,cr:true},
+  {ph:"pre",n:"Order front entry door -- 2-4 week lead",w:"V10",s:-4,d:0.3,ms:false,cr:false},
+  {ph:"pre",n:"Owner provides signed & stamped SE drawings",w:"Owner / SE",s:-3,d:0.5,ms:false,cr:true},
+  {ph:"pre",n:"V10 reviews structural drawings with superintendent",w:"V10 Super",s:-3,d:0.5,ms:false,cr:false},
+  {ph:"pre",n:"Confirm site access -- keys, alarm codes, hours",w:"Owner + V10",s:-3,d:0.3,ms:false,cr:false},
+  {ph:"pre",n:"All material selections -- showroom visits",w:"Owner",s:-3,d:1.5,ms:false,cr:false},
+  {ph:"pre",n:"Confirm all kitchen fixture & appliance specs",w:"Owner",s:-2,d:0.5,ms:false,cr:false},
+  {ph:"pre",n:"Confirm master bath: walk-in shower vs. freestanding tub",w:"Owner",s:-2,d:0.3,ms:false,cr:true},
+  {ph:"pre",n:"Confirm all paint colors -- interior & exterior",w:"Owner",s:-2,d:0.3,ms:false,cr:false},
+  {ph:"pre",n:"Confirm wood ceiling stain color & sheen level",w:"Owner",s:-2,d:0.3,ms:false,cr:false},
+  {ph:"pre",n:"Order closet systems -- 2-3 week lead",w:"V10",s:-1,d:0.3,ms:false,cr:false},
+  {ph:"pre",n:"Order heated floor system -- master bath",w:"V10",s:-1,d:0.3,ms:false,cr:false},
+  {ph:"pre",n:"Site walk-through with all lead trades",w:"V10",s:-1,d:0.3,ms:false,cr:false},
+  {ph:"pre",n:"Owner removes all personal items & furniture",w:"Owner",s:-1,d:0.5,ms:false,cr:false},
+  {ph:"pre",n:"Deliver site protection & temporary facilities",w:"V10",s:-1,d:0.3,ms:false,cr:false},
+  {ph:"p1",n:"Deliver dumpster #1 & establish site",w:"V10",s:0,d:0.18,ms:false,cr:false},
+  {ph:"p1",n:"Protect all surfaces not being demoed",w:"V10",s:0,d:0.27,ms:false,cr:false},
+  {ph:"p1",n:"Install temporary shoring at all column locations",w:"V10 Struct",s:0,d:0.89,ms:false,cr:true},
+  {ph:"p1",n:"Photograph all existing conditions",w:"V10 Super",s:0,d:0.18,ms:false,cr:false},
+  {ph:"p1",n:"Demo non-structural partition walls per floor plan",w:"V10 Framing",s:0.27,d:1.78,ms:false,cr:false},
+  {ph:"p1",n:"Demo kitchen cabinets, counters & backsplash",w:"V10",s:0.27,d:0.89,ms:false,cr:false},
+  {ph:"p1",n:"Disconnect & cap kitchen plumbing",w:"V10 Plumb",s:0.27,d:0.44,ms:false,cr:false},
+  {ph:"p1",n:"Demo Bathroom #1 -- tile, fixtures & vanity",w:"V10",s:0.27,d:0.89,ms:false,cr:false},
+  {ph:"p1",n:"Demo Bathroom #2 Master -- tile & fixtures",w:"V10",s:0.44,d:1.78,ms:false,cr:false},
+  {ph:"p1",n:"Remove existing flooring -- ground floor",w:"V10",s:0.27,d:0.89,ms:false,cr:false},
+  {ph:"p1",n:"Remove existing flooring -- upper floor",w:"V10",s:0.62,d:0.89,ms:false,cr:false},
+  {ph:"p1",n:"Remove load-bearing columns & pillars",w:"V10 Struct",s:1.16,d:0.89,ms:false,cr:true},
+  {ph:"p1",n:"Dumpster pull #1 -- all demo debris",w:"V10",s:1.6,d:0.18,ms:false,cr:false},
+  {ph:"p2",n:"Layout new partitions -- snap chalk lines",w:"V10 Framing",s:2.22,d:0.27,ms:false,cr:false},
+  {ph:"p2",n:"Frame new interior partition walls -- ground floor",w:"V10 Framing",s:2.4,d:1.78,ms:false,cr:false},
+  {ph:"p2",n:"Frame new bathroom addition walls & partition",w:"V10 Framing",s:2.49,d:1.33,ms:false,cr:false},
+  {ph:"p2",n:"Frame all new door openings",w:"V10 Framing",s:2.67,d:0.89,ms:false,cr:false},
+  {ph:"p2",n:"Frame all new window openings",w:"V10 Framing",s:2.84,d:0.89,ms:false,cr:false},
+  {ph:"p2",n:"Install all blocking & backing (cabinets, fixtures)",w:"V10 Framing",s:2.93,d:1.33,ms:false,cr:true},
+  {ph:"p2",n:"Install shower niche & accessory backing",w:"V10 Framing",s:3.11,d:0.44,ms:false,cr:false},
+  {ph:"p2",n:"Frame ceiling patches at removed column locations",w:"V10 Framing",s:2.93,d:0.89,ms:false,cr:false},
+  {ph:"p2",n:"Framing inspection walk-through",w:"V10 Super",s:3.47,d:0.18,ms:false,cr:false},
+  {ph:"p3",n:"Rough plumbing -- new bathroom addition",w:"V10 Plumb",s:3.56,d:1.78,ms:false,cr:true},
+  {ph:"p3",n:"Rough plumbing -- Bathroom #1 relocations",w:"V10 Plumb",s:3.56,d:0.89,ms:false,cr:false},
+  {ph:"p3",n:"Rough plumbing -- Bathroom #2 Master",w:"V10 Plumb",s:3.82,d:1.33,ms:false,cr:true},
+  {ph:"p3",n:"Rough plumbing -- kitchen sink & dishwasher",w:"V10 Plumb",s:3.82,d:0.44,ms:false,cr:false},
+  {ph:"p3",n:"Pressure test all rough plumbing",w:"V10 Plumb",s:4.27,d:0.27,ms:false,cr:false},
+  {ph:"p3",n:"Rough electrical -- new bathroom addition",w:"V10 Elec",s:3.82,d:0.89,ms:false,cr:false},
+  {ph:"p3",n:"Rough electrical -- Bathroom #1",w:"V10 Elec",s:4.18,d:0.44,ms:false,cr:false},
+  {ph:"p3",n:"Rough electrical -- Bathroom #2 Master",w:"V10 Elec",s:4.18,d:0.89,ms:false,cr:false},
+  {ph:"p3",n:"Rough electrical -- kitchen appliance circuits",w:"V10 Elec",s:4.44,d:1.33,ms:false,cr:true},
+  {ph:"p3",n:"Rough electrical -- all lighting circuits, ground floor",w:"V10 Elec",s:4.62,d:1.33,ms:false,cr:false},
+  {ph:"p3",n:"Rough electrical -- all lighting circuits, upper floor",w:"V10 Elec",s:5.07,d:0.89,ms:false,cr:false},
+  {ph:"p3",n:"MEP rough-in inspection with owner",w:"V10 + Owner",s:5.6,d:0.44,ms:true,cr:false},
+  {ph:"p3",n:"Address all MEP inspection corrections",w:"V10",s:5.78,d:0.27,ms:false,cr:false},
+  {ph:"p3",n:"DRAW 1 MILESTONE",w:"Owner + V10",s:6.04,d:0.09,ms:true,cr:false},
+  {ph:"p4",n:"Waterproofing membrane -- Bathroom #1",w:"V10 Tile",s:6.4,d:0.89,ms:false,cr:true},
+  {ph:"p4",n:"Cement board -- Bathroom #1 shower walls",w:"V10 Tile",s:6.58,d:0.44,ms:false,cr:false},
+  {ph:"p4",n:"Waterproofing membrane -- Bathroom #2 Master",w:"V10 Tile",s:6.58,d:0.89,ms:false,cr:false},
+  {ph:"p4",n:"Cement board -- Bathroom #2 Master",w:"V10 Tile",s:6.76,d:0.44,ms:false,cr:false},
+  {ph:"p4",n:"Waterproofing membrane -- new bathroom addition",w:"V10 Tile",s:6.93,d:0.89,ms:false,cr:false},
+  {ph:"p4",n:"All WP membranes cure -- 48 hour minimum",w:"V10 Tile",s:7.38,d:0.44,ms:false,cr:true},
+  {ph:"p5",n:"Hang drywall -- GF partition walls (5/8 in. Type X)",w:"V10 DW",s:6.22,d:1.78,ms:false,cr:false},
+  {ph:"p5",n:"Hang drywall -- new bathroom addition",w:"V10 DW",s:6.4,d:0.89,ms:false,cr:false},
+  {ph:"p5",n:"Hang drywall -- upper floor",w:"V10 DW",s:6.67,d:0.89,ms:false,cr:false},
+  {ph:"p5",n:"Patch drywall at all removed column locations",w:"V10 DW",s:6.67,d:1.33,ms:false,cr:false},
+  {ph:"p5",n:"Install corner bead & control joints",w:"V10 DW",s:7.11,d:0.44,ms:false,cr:false},
+  {ph:"p5",n:"Tape & bed -- Coat 1 (tape coat)",w:"V10 DW",s:7.38,d:1.78,ms:false,cr:false},
+  {ph:"p5",n:"Coat 1 dry time -- 24 hour minimum",w:"V10 DW",s:7.82,d:0.27,ms:false,cr:false},
+  {ph:"p5",n:"Tape & bed -- Coat 2 (fill coat)",w:"V10 DW",s:8.0,d:1.33,ms:false,cr:false},
+  {ph:"p5",n:"Coat 2 dry time -- 24 hour minimum",w:"V10 DW",s:8.44,d:0.27,ms:false,cr:false},
+  {ph:"p5",n:"Tape & bed -- Coat 3 (finish coat)",w:"V10 DW",s:8.62,d:1.78,ms:false,cr:false},
+  {ph:"p5",n:"Sand all drywall -- 120 then 150 grit",w:"V10 DW",s:9.16,d:1.33,ms:false,cr:false},
+  {ph:"p5",n:"Texture matching -- ceilings & walls throughout",w:"V10 DW",s:9.78,d:1.78,ms:false,cr:false},
+  {ph:"p5",n:"Final drywall inspection walk-through",w:"V10 Super",s:10.4,d:0.27,ms:false,cr:false},
+  {ph:"p6",n:"Confirm flooring delivery on-site",w:"V10",s:9.78,d:0.18,ms:false,cr:true},
+  {ph:"p6",n:"Acclimate flooring on-site -- 48 hour minimum",w:"V10",s:9.78,d:0.44,ms:false,cr:true},
+  {ph:"p6",n:"Inspect & prep subfloor -- grind highs, fill lows",w:"V10 Floor",s:9.78,d:1.33,ms:false,cr:false},
+  {ph:"p6",n:"Apply leveling compound; allow full cure",w:"V10 Floor",s:10.04,d:0.89,ms:false,cr:false},
+  {ph:"p6",n:"Confirm flooring direction with owner",w:"V10 + Owner",s:10.22,d:0.18,ms:false,cr:false},
+  {ph:"p6",n:"Install flooring -- ground floor main areas",w:"V10 Floor",s:10.4,d:1.78,ms:false,cr:false},
+  {ph:"p6",n:"Install flooring -- ground floor remaining areas",w:"V10 Floor",s:10.93,d:1.33,ms:false,cr:false},
+  {ph:"p6",n:"Install flooring -- upper floor",w:"V10 Floor",s:11.29,d:1.78,ms:false,cr:false},
+  {ph:"p6",n:"Install all base shoe & quarter round",w:"V10 Floor",s:12.0,d:0.89,ms:false,cr:false},
+  {ph:"p6",n:"Install all transition strips",w:"V10 Floor",s:12.27,d:0.44,ms:false,cr:false},
+  {ph:"p7",n:"Confirm all tile on-site -- check dye lot consistency",w:"V10 Tile",s:9.78,d:0.27,ms:false,cr:true},
+  {ph:"p7",n:"Bath #1 -- dry lay floor tile; confirm layout with owner",w:"V10 Tile",s:9.96,d:0.44,ms:false,cr:false},
+  {ph:"p7",n:"Bath #1 -- set floor tile (thinset, level, spacers)",w:"V10 Tile",s:10.22,d:0.89,ms:false,cr:false},
+  {ph:"p7",n:"Bath #1 -- floor tile cure -- 24 hours",w:"V10 Tile",s:10.67,d:0.27,ms:false,cr:false},
+  {ph:"p7",n:"Bath #1 -- set shower wall tile",w:"V10 Tile",s:10.67,d:1.33,ms:false,cr:false},
+  {ph:"p7",n:"Bath #1 -- grout all tile surfaces",w:"V10 Tile",s:11.38,d:0.44,ms:false,cr:false},
+  {ph:"p7",n:"Bath #1 -- grout cure & seal -- 48-72 hours",w:"V10 Tile",s:11.56,d:0.62,ms:false,cr:false},
+  {ph:"p7",n:"Bath #2 Master -- dry lay floor tile",w:"V10 Tile",s:11.11,d:0.44,ms:false,cr:false},
+  {ph:"p7",n:"Bath #2 Master -- set floor tile",w:"V10 Tile",s:11.29,d:1.33,ms:false,cr:false},
+  {ph:"p7",n:"Bath #2 Master -- set shower/tub surround tile",w:"V10 Tile",s:11.73,d:1.78,ms:false,cr:true},
+  {ph:"p7",n:"Bath #2 Master -- decorative niche tile",w:"V10 Tile",s:12.71,d:0.44,ms:false,cr:false},
+  {ph:"p7",n:"Bath #2 Master -- grout all surfaces",w:"V10 Tile",s:12.89,d:0.89,ms:false,cr:false},
+  {ph:"p7",n:"Bath #2 Master -- grout cure & seal",w:"V10 Tile",s:13.16,d:0.62,ms:false,cr:false},
+  {ph:"p7",n:"New bathroom -- set floor & wall tile",w:"V10 Tile",s:12.44,d:0.89,ms:false,cr:false},
+  {ph:"p7",n:"New bathroom -- grout & cure",w:"V10 Tile",s:12.89,d:0.89,ms:false,cr:false},
+  {ph:"p7",n:"All bathrooms -- apply grout sealer",w:"V10 Tile",s:13.78,d:0.44,ms:false,cr:false},
+  {ph:"p8",n:"Confirm window delivery on-site; inspect all units",w:"V10",s:8.44,d:0.27,ms:false,cr:false},
+  {ph:"p8",n:"Remove & dispose all existing windows (18-22 units)",w:"V10 Windows",s:8.62,d:1.78,ms:false,cr:false},
+  {ph:"p8",n:"Install all new window units -- flash, seal & wrap",w:"V10 Windows",s:8.89,d:2.67,ms:false,cr:true},
+  {ph:"p8",n:"Interior sill & apron installation at all windows",w:"V10 Carp",s:10.22,d:0.89,ms:false,cr:false},
+  {ph:"p8",n:"Caulk all window perimeters interior & exterior",w:"V10",s:10.67,d:0.44,ms:false,cr:false},
+  {ph:"p8",n:"Remove & dispose existing front entry door",w:"V10",s:8.89,d:0.44,ms:false,cr:false},
+  {ph:"p8",n:"Install new front entry door -- frame, level, seal",w:"V10 Carp",s:9.16,d:1.33,ms:false,cr:false},
+  {ph:"p8",n:"Install entry door hardware",w:"V10 Carp",s:9.78,d:0.44,ms:false,cr:false},
+  {ph:"p8",n:"Remove & dispose existing patio doors -- 3 sets",w:"V10",s:9.33,d:0.89,ms:false,cr:false},
+  {ph:"p8",n:"Install new glass patio door units -- all 3 sets",w:"V10 Carp",s:9.78,d:1.78,ms:false,cr:true},
+  {ph:"p8",n:"Install patio door hardware & caulk all perimeters",w:"V10 Carp",s:11.11,d:0.44,ms:false,cr:false},
+  {ph:"p9",n:"Confirm cabinet delivery on-site; inspect all units",w:"V10 + Supp",s:8.44,d:0.27,ms:false,cr:true},
+  {ph:"p9",n:"Locate studs & snap level reference lines",w:"V10 Mill",s:8.62,d:0.27,ms:false,cr:false},
+  {ph:"p9",n:"Install base cabinets -- level, plumb & secure",w:"V10 Mill",s:8.71,d:1.78,ms:false,cr:false},
+  {ph:"p9",n:"Install upper cabinets -- level, plumb & secure",w:"V10 Mill",s:9.33,d:1.33,ms:false,cr:false},
+  {ph:"p9",n:"Install kitchen island -- secure to floor & level",w:"V10 Mill",s:10.04,d:0.89,ms:false,cr:false},
+  {ph:"p9",n:"Install all cabinet doors, drawers & adjust hinges",w:"V10 Mill",s:10.49,d:0.44,ms:false,cr:false},
+  {ph:"p9",n:"Install all cabinet hardware",w:"V10 Mill",s:10.67,d:0.27,ms:false,cr:false},
+  {ph:"p9",n:"Install under-cabinet LED lighting",w:"V10 Elec",s:10.67,d:0.44,ms:false,cr:false},
+  {ph:"p9",n:"Bath #1 -- vanity & mirror installation",w:"V10 Mill",s:9.78,d:0.44,ms:false,cr:false},
+  {ph:"p9",n:"Bath #2 Master -- double vanity & mirrors installation",w:"V10 Mill",s:9.96,d:0.44,ms:false,cr:false},
+  {ph:"p9",n:"New bath -- vanity & mirror installation",w:"V10 Mill",s:10.04,d:0.44,ms:false,cr:false},
+  {ph:"p9",n:"COUNTERTOP TEMPLATE -- fabricator measures all runs",w:"Fabricator",s:10.93,d:0.27,ms:true,cr:true},
+  {ph:"p9",n:"Countertop fabrication -- off-site (7-10 business days)",w:"Fabricator",s:11.29,d:1.33,ms:false,cr:false},
+  {ph:"p9",n:"Countertop installation",w:"Fab + V10",s:12.62,d:0.44,ms:false,cr:true},
+  {ph:"p9",n:"Caulk countertop to wall & cabinet joints",w:"V10",s:12.89,d:0.27,ms:false,cr:false},
+  {ph:"p9",n:"Kitchen backsplash tile -- set, grout & cure",w:"V10 Tile",s:13.07,d:1.78,ms:false,cr:false},
+  {ph:"p9",n:"Master bedroom closet system installation",w:"V10 Mill",s:10.67,d:1.78,ms:false,cr:false},
+  {ph:"p9",n:"Bedroom #2 & #3 closet systems installation",w:"V10 Mill",s:11.29,d:1.78,ms:false,cr:false},
+  {ph:"p9",n:"DRAW 2 MILESTONE",w:"Owner + V10",s:13.16,d:0.09,ms:true,cr:false},
+  {ph:"p10",n:"Prep all surfaces -- sand, fill nail holes, caulk trim",w:"V10 Paint",s:10.22,d:0.89,ms:false,cr:false},
+  {ph:"p10",n:"Mask all floors, cabinets, windows & hardware",w:"V10 Paint",s:10.49,d:0.89,ms:false,cr:false},
+  {ph:"p10",n:"Prime all walls & ceilings -- both floors",w:"V10 Paint",s:10.93,d:1.78,ms:false,cr:false},
+  {ph:"p10",n:"Walls Coat 1 -- ground floor",w:"V10 Paint",s:11.38,d:1.33,ms:false,cr:false},
+  {ph:"p10",n:"Walls Coat 1 -- upper floor",w:"V10 Paint",s:11.56,d:1.33,ms:false,cr:false},
+  {ph:"p10",n:"Walls Coat 2 -- ground floor",w:"V10 Paint",s:11.82,d:1.33,ms:false,cr:false},
+  {ph:"p10",n:"Walls Coat 2 -- upper floor",w:"V10 Paint",s:12.0,d:1.33,ms:false,cr:false},
+  {ph:"p10",n:"Ceilings -- 2 coats, both floors",w:"V10 Paint",s:12.18,d:1.78,ms:false,cr:false},
+  {ph:"p10",n:"Trim, baseboard & door casings -- 2 coats",w:"V10 Paint",s:12.44,d:1.78,ms:false,cr:false},
+  {ph:"p10",n:"All interior doors -- 2 coats",w:"V10 Paint",s:12.62,d:1.78,ms:false,cr:false},
+  {ph:"p10",n:"Touch-up & detail paint throughout",w:"V10 Paint",s:13.16,d:0.89,ms:false,cr:false},
+  {ph:"p11",n:"Power wash 1st floor exterior envelope",w:"V10 Paint",s:11.56,d:0.44,ms:false,cr:false},
+  {ph:"p11",n:"Exterior surface prep -- caulk all joints & cracks",w:"V10 Paint",s:11.82,d:0.89,ms:false,cr:false},
+  {ph:"p11",n:"Exterior prime coat -- 1st floor all surfaces",w:"V10 Paint",s:12.18,d:0.89,ms:false,cr:false},
+  {ph:"p11",n:"Exterior body color -- Coat 1, 1st floor",w:"V10 Paint",s:12.44,d:0.89,ms:false,cr:false},
+  {ph:"p11",n:"Exterior body color -- Coat 2, 1st floor",w:"V10 Paint",s:12.71,d:0.89,ms:false,cr:false},
+  {ph:"p11",n:"Exterior trim, fascia & soffits",w:"V10 Paint",s:13.07,d:0.89,ms:false,cr:false},
+  {ph:"p11",n:"Paint front entry door & frame -- accent color",w:"V10 Paint",s:13.33,d:0.44,ms:false,cr:false},
+  {ph:"p12",n:"Bath #1 -- plumbing trim-out (faucet, toilet, shower)",w:"V10 Plumb",s:11.56,d:0.89,ms:false,cr:false},
+  {ph:"p12",n:"Bath #2 Master -- plumbing trim-out",w:"V10 Plumb",s:11.82,d:0.89,ms:false,cr:false},
+  {ph:"p12",n:"Bath #2 Master -- frameless glass shower door install",w:"Glass Sub",s:12.0,d:0.89,ms:false,cr:false},
+  {ph:"p12",n:"New bathroom -- plumbing trim-out",w:"V10 Plumb",s:12.0,d:0.44,ms:false,cr:false},
+  {ph:"p12",n:"Kitchen -- sink, faucet, dishwasher & disposal",w:"V10 Plumb",s:12.18,d:0.89,ms:false,cr:false},
+  {ph:"p12",n:"All bathrooms -- GFCI outlets & exhaust fans",w:"V10 Elec",s:12.0,d:0.44,ms:false,cr:false},
+  {ph:"p12",n:"All bathrooms -- light fixtures",w:"V10 Elec",s:12.27,d:0.44,ms:false,cr:false},
+  {ph:"p12",n:"Master bath -- heated floor thermostat & test",w:"V10 Elec",s:12.44,d:0.44,ms:false,cr:false},
+  {ph:"p12",n:"Kitchen -- outlets, switches & appliance connections",w:"V10 Elec",s:12.44,d:0.89,ms:false,cr:false},
+  {ph:"p12",n:"All lighting fixtures -- both floors",w:"V10 Elec",s:12.71,d:1.33,ms:false,cr:false},
+  {ph:"p12",n:"Test all circuits, outlets, GFCI & exhaust fans",w:"V10 Elec",s:13.07,d:0.62,ms:false,cr:false},
+  {ph:"p12",n:"DRAW 3 MILESTONE",w:"Owner + V10",s:13.33,d:0.09,ms:true,cr:false},
+  {ph:"p13",n:"Protect flooring in living & dining areas",w:"V10",s:12.89,d:0.27,ms:false,cr:false},
+  {ph:"p13",n:"Set up scaffolding / staging at ceiling height",w:"V10",s:13.07,d:0.44,ms:false,cr:false},
+  {ph:"p13",n:"Sand existing wood ceiling -- living area",w:"V10",s:13.33,d:1.33,ms:false,cr:false},
+  {ph:"p13",n:"Sand existing wood ceiling -- dining area",w:"V10",s:14.04,d:0.89,ms:false,cr:false},
+  {ph:"p13",n:"Vacuum & tack all sanded surfaces",w:"V10",s:14.67,d:0.27,ms:false,cr:false},
+  {ph:"p13",n:"Apply stain -- Coat 1 (living & dining)",w:"V10",s:14.84,d:0.89,ms:false,cr:false},
+  {ph:"p13",n:"Stain dry time -- 24 hour minimum",w:"V10",s:15.38,d:0.44,ms:false,cr:false},
+  {ph:"p13",n:"Apply topcoat / seal coat",w:"V10",s:15.73,d:0.89,ms:false,cr:false},
+  {ph:"p13",n:"Topcoat cure -- 24 hours; remove staging",w:"V10",s:16.27,d:0.44,ms:false,cr:false},
+  {ph:"p14",n:"V10 internal punch list walk -- all rooms all floors",w:"V10 Super",s:13.33,d:0.89,ms:false,cr:false},
+  {ph:"p14",n:"Paint touch-ups throughout",w:"V10 Paint",s:13.6,d:0.89,ms:false,cr:false},
+  {ph:"p14",n:"Caulk all tile-to-fixture transitions -- all baths",w:"V10",s:13.6,d:0.44,ms:false,cr:false},
+  {ph:"p14",n:"Caulk all countertop, window & door perimeters",w:"V10",s:13.78,d:0.44,ms:false,cr:false},
+  {ph:"p14",n:"Install all bathroom accessories -- all 3 baths",w:"V10",s:13.78,d:0.44,ms:false,cr:false},
+  {ph:"p14",n:"Adjust all doors, cabinets & drawers",w:"V10 Carp",s:14.04,d:0.44,ms:false,cr:false},
+  {ph:"p14",n:"Test all plumbing -- run every faucet; check for leaks",w:"V10 Plumb",s:14.04,d:0.44,ms:false,cr:false},
+  {ph:"p14",n:"Test all electrical -- every outlet, switch & fixture",w:"V10 Elec",s:14.22,d:0.44,ms:false,cr:false},
+  {ph:"p14",n:"Remove all tools, staging & remaining materials",w:"V10",s:14.22,d:0.89,ms:false,cr:false},
+  {ph:"p14",n:"Final deep clean -- all rooms, all surfaces, all floors",w:"Cleaning Crew",s:14.49,d:0.89,ms:false,cr:false},
+  {ph:"p14",n:"Remove all surface protection & floor paper",w:"V10",s:14.84,d:0.27,ms:false,cr:false},
+  {ph:"p14",n:"OWNER FINAL WALKTHROUGH",w:"Owner + V10",s:15.11,d:0.89,ms:true,cr:false},
+  {ph:"p14",n:"Address all owner punch list items",w:"V10",s:15.56,d:0.89,ms:false,cr:false},
+  {ph:"p14",n:"FINAL SIGN-OFF -- SUBSTANTIAL COMPLETION",w:"Owner + V10",s:15.82,d:0.18,ms:true,cr:false},
 ];
-
-const phMap={};PH.forEach(p=>phMap[p.id]=p);
-const collapsed={};
-const statuses={};
-TASKS.forEach(t=>statuses[t.n]='Pending');
-
+const collapsed={},statuses={};
+TASKS.forEach(t=>statuses[t.n]="Pending");
 function ea(){PH.forEach(p=>delete collapsed[p.id]);render();}
 function ca(){PH.forEach(p=>collapsed[p.id]=true);render();}
-
 function updateStats(){
-  const total=TASKS.length;
-  const complete=TASKS.filter(t=>statuses[t.n]==='Complete').length;
-  const inprog=TASKS.filter(t=>statuses[t.n]==='In Progress').length;
-  const pending=TASKS.filter(t=>statuses[t.n]==='Pending').length;
+  const total=TASKS.length,complete=TASKS.filter(t=>statuses[t.n]==="Complete").length;
+  const inprog=TASKS.filter(t=>statuses[t.n]==="In Progress").length,pending=TASKS.filter(t=>statuses[t.n]==="Pending").length;
   const pct=Math.round(complete/total*100);
-  document.getElementById('stats').innerHTML=`
-    <div class="stat"><div class="stat-n">${total}</div><div class="stat-l">Total tasks</div></div>
-    <div class="stat green"><div class="stat-n">${complete}</div><div class="stat-l">Complete</div></div>
-    <div class="stat blue"><div class="stat-n">${inprog}</div><div class="stat-l">In progress</div></div>
-    <div class="stat orange"><div class="stat-n">${pending}</div><div class="stat-l">Pending</div></div>
-    <div class="stat"><div class="stat-n">${pct}%</div><div class="stat-l">% complete</div></div>
-    <div class="stat" style="min-width:160px;text-align:left;padding:8px 12px">
-      <div style="font-size:10px;color:#777;margin-bottom:4px">Overall progress</div>
-      <div style="background:#eee;border-radius:4px;height:8px;overflow:hidden">
-        <div style="background:#639922;height:100%;width:${pct}%;border-radius:4px;transition:width 0.3s"></div>
-      </div>
-    </div>`;
+  document.getElementById("stats").innerHTML='<div class="stat"><div class="stat-n">'+total+'</div><div class="stat-l">Total tasks</div></div>'
+    +'<div class="stat green"><div class="stat-n">'+complete+'</div><div class="stat-l">Complete</div></div>'
+    +'<div class="stat blue"><div class="stat-n">'+inprog+'</div><div class="stat-l">In progress</div></div>'
+    +'<div class="stat orange"><div class="stat-n">'+pending+'</div><div class="stat-l">Pending</div></div>'
+    +'<div class="stat"><div class="stat-n">'+pct+'%</div><div class="stat-l">Complete</div></div>'
+    +'<div class="stat" style="min-width:160px;text-align:left;padding:8px 12px"><div style="font-size:10px;color:#777;margin-bottom:4px">Overall progress</div>'
+    +'<div style="background:#eee;border-radius:4px;height:8px;overflow:hidden"><div style="background:#639922;height:100%;width:'+pct+'%;border-radius:4px"></div></div></div>';
 }
-
 function buildLegend(){
-  const l=document.getElementById('leg');l.innerHTML='';
-  PH.forEach(ph=>{
-    const d=document.createElement('div');d.className='li';
-    d.innerHTML=`<span class="ld" style="background:${ph.color}"></span><span>${ph.label}</span>`;
-    l.appendChild(d);
-  });
-  const cr=document.createElement('div');cr.className='li';
-  cr.innerHTML='<span style="width:12px;height:12px;border-left:3px solid #E24B4A;background:transparent;flex-shrink:0;display:inline-block"></span><span>Critical path item</span>';l.appendChild(cr);
-  const ms=document.createElement('div');ms.className='li';
-  ms.innerHTML='<span style="width:12px;height:12px;border-radius:2px;transform:rotate(45deg);background:#E24B4A;flex-shrink:0;display:inline-block"></span><span>Milestone / payment draw</span>';l.appendChild(ms);
-  const now=document.createElement('div');now.className='li';
-  now.innerHTML='<span style="width:12px;height:12px;border-radius:3px;background:#fff5f5;border:1px solid #E24B4A;flex-shrink:0;display:inline-block"></span><span>Today — May 1, 2026</span>';l.appendChild(now);
+  const l=document.getElementById("leg");l.innerHTML="";
+  PH.forEach(ph=>{const d=document.createElement("div");d.className="li";d.innerHTML='<span class="ld" style="background:'+ph.color+'"></span><span>'+ph.label+'</span>';l.appendChild(d);});
+  ["<span style='width:12px;height:12px;border-left:3px solid #E24B4A;background:transparent;flex-shrink:0;display:inline-block'></span><span>Critical path</span>",
+   "<span style='width:12px;height:12px;border-radius:2px;transform:rotate(45deg);background:#E24B4A;flex-shrink:0;display:inline-block'></span><span>Milestone</span>",
+   "<span style='width:12px;height:12px;border-radius:3px;background:#fff5f5;border:1px solid #E24B4A;flex-shrink:0;display:inline-block'></span><span>Today</span>"
+  ].forEach(h=>{const d=document.createElement("div");d.className="li";d.innerHTML=h;l.appendChild(d);});
 }
-
-function buildPhaseFilter(){
-  const s=document.getElementById('pf');
-  PH.forEach(ph=>{const o=document.createElement('option');o.value=ph.id;o.textContent=ph.label;s.appendChild(o);});
-}
-
+function buildPhaseFilter(){const s=document.getElementById("pf");PH.forEach(ph=>{const o=document.createElement("option");o.value=ph.id;o.textContent=ph.label;s.appendChild(o);});}
 function render(){
-  const pf=document.getElementById('pf').value;
-  const sf=document.getElementById('sf').value;
-  const t=document.getElementById('gt');t.innerHTML='';
-  const weeks=[];
-  for(let w=MIN_W;w<=MAX_W+1;w++) weeks.push(w);
+  const pf=document.getElementById("pf").value,sf=document.getElementById("sf").value;
+  const t=document.getElementById("gt");t.innerHTML="";
+  const weeks=[];for(let w=MIN_W;w<=MAX_W+1;w++)weeks.push(w);
   const todayW=todayWeek();
-
-  const hdr=document.createElement('tr');hdr.className='hr';
-  const h1=document.createElement('th');h1.className='tc';h1.textContent='Task / Activity';hdr.appendChild(h1);
-  const h2=document.createElement('th');h2.className='wc';h2.textContent='Trade';hdr.appendChild(h2);
+  const hdr=document.createElement("tr");hdr.className="hr";
+  ["th","th"].forEach((x,i)=>{const h=document.createElement("th");h.className=i===0?"tc":"wc";h.textContent=i===0?"Task / Activity":"Trade";hdr.appendChild(h);});
   weeks.forEach(w=>{
-    const th=document.createElement('th');
-    const isT=w<=todayW&&w+1>todayW;
-    if(isT)th.className='today-hdr';
-    th.style.cssText='min-width:34px;max-width:34px;border-left:1px solid #e8e8e8;padding:3px 2px';
-    const lbl=w<0?'Pre'+Math.abs(w):'Wk'+(w+1);
-    const dl=weekLabel(w);
-    th.innerHTML=`<div style="font-size:9px;font-weight:600">${lbl}</div><div style="font-size:8px;opacity:0.65">${dl}</div>`;
+    const th=document.createElement("th");
+    if(w<=todayW&&w+1>todayW)th.className="today-hdr";
+    th.style.cssText="min-width:34px;max-width:34px;border-left:1px solid #e8e8e8;padding:3px 2px";
+    const d=addDays(START_DATE,w*7);
+    th.innerHTML='<div style="font-size:9px;font-weight:600">'+(w<0?"Pre"+Math.abs(w):"Wk"+(w+1))+'</div><div style="font-size:8px;opacity:0.65">'+(d.getMonth()+1)+"/"+d.getDate()+'</div>';
     hdr.appendChild(th);
   });
   t.appendChild(hdr);
-
-  const tbody=document.createElement('tbody');
+  const tbody=document.createElement("tbody");
   PH.forEach(ph=>{
-    if(pf!=='all'&&pf!==ph.id)return;
-    const tasks=TASKS.filter(t=>t.ph===ph.id&&(sf==='all'||statuses[t.n]===sf));
+    if(pf!=="all"&&pf!==ph.id)return;
+    const tasks=TASKS.filter(t=>t.ph===ph.id&&(sf==="all"||statuses[t.n]===sf));
     if(!tasks.length)return;
-    const pr=document.createElement('tr');pr.className='ph';
-    const ptd=document.createElement('td');
-    ptd.colSpan=weeks.length+2;
-    ptd.style.cssText=`background:${ph.color};color:#fff;cursor:pointer;font-size:11px;font-weight:600;padding:5px 10px;position:sticky;left:0;letter-spacing:0.02em`;
-    ptd.textContent=(collapsed[ph.id]?'▶ ':'▼ ')+ph.label+' ('+tasks.length+' tasks)';
+    const pr=document.createElement("tr");pr.className="ph";
+    const ptd=document.createElement("td");ptd.colSpan=weeks.length+2;
+    ptd.style.cssText="background:"+ph.color+";color:#fff;cursor:pointer;font-size:11px;font-weight:600;padding:5px 10px;position:sticky;left:0";
+    ptd.textContent=(collapsed[ph.id]?"\u25b6 ":"\u25bc ")+ph.label+" ("+tasks.length+" tasks)";
     ptd.onclick=()=>{collapsed[ph.id]?delete collapsed[ph.id]:(collapsed[ph.id]=true);render();};
     pr.appendChild(ptd);tbody.appendChild(pr);
     if(collapsed[ph.id])return;
-
     tasks.forEach(task=>{
-      const tr=document.createElement('tr');tr.className='tr';
-      const nt=document.createElement('td');nt.className='tn';
-      if(task.cr)nt.style.borderLeft='3px solid #E24B4A';
-      if(task.ms){nt.style.fontWeight='600';nt.style.color='#1B3A6B';}
+      const tr=document.createElement("tr");tr.className="tr";
+      const nt=document.createElement("td");nt.className="tn";
+      if(task.cr)nt.style.borderLeft="3px solid #E24B4A";
+      if(task.ms){nt.style.fontWeight="600";nt.style.color="#1B3A6B";}
       nt.textContent=task.n;nt.title=task.n;tr.appendChild(nt);
-      const wt=document.createElement('td');wt.className='wh';wt.textContent=task.w;wt.title=task.w;tr.appendChild(wt);
+      const wt=document.createElement("td");wt.className="wh";wt.textContent=task.w;tr.appendChild(wt);
       weeks.forEach(w=>{
-        const td=document.createElement('td');td.className='dc';
-        const isT=w<=todayW&&w+1>todayW;
-        if(isT)td.classList.add('today-col');
+        const td=document.createElement("td");td.className="dc";
+        if(w<=todayW&&w+1>todayW)td.classList.add("today-col");
         const ts=task.s,te=task.s+task.d,ws=w,we=w+1;
         if(ts<we&&te>ws){
-          const os=Math.max(ts,ws),oe=Math.min(te,we);
-          const lp=(os-ws)/(we-ws)*100,wp=(oe-os)/(we-ws)*100;
+          const os=Math.max(ts,ws),oe=Math.min(te,we),lp=(os-ws)/(we-ws)*100,wp=(oe-os)/(we-ws)*100;
           if(task.ms&&Math.abs(task.s-w)<0.7){
-            const dm=document.createElement('div');dm.className='ms';
-            dm.style.cssText='left:50%;margin-left:-6px';dm.title=task.n;td.appendChild(dm);
+            const dm=document.createElement("div");dm.className="ms";dm.style.cssText="left:50%;margin-left:-6px";dm.title=task.n;td.appendChild(dm);
           } else {
-            const bar=document.createElement('div');bar.className='bar';
-            bar.style.left=lp+'%';bar.style.width=wp+'%';
-            const st=statuses[task.n];
-            bar.style.background=st==='Complete'?'#639922':st==='In Progress'?'#185FA5':ph.color;
-            bar.title=task.n+'\nTrade: '+task.w+'\nClick to update status';
-            bar.onclick=()=>{
-              const opts=['Pending','In Progress','Complete'];
-              const cur=opts.indexOf(statuses[task.n]);
-              statuses[task.n]=opts[(cur+1)%opts.length];
-              render();updateStats();
-            };
+            const bar=document.createElement("div");bar.className="bar";bar.style.left=lp+"%";bar.style.width=wp+"%";
+            const st=statuses[task.n];bar.style.background=st==="Complete"?"#639922":st==="In Progress"?"#185FA5":ph.color;
+            bar.title=task.n;bar.onclick=()=>{const opts=["Pending","In Progress","Complete"];statuses[task.n]=opts[(opts.indexOf(statuses[task.n])+1)%opts.length];render();updateStats();};
             td.appendChild(bar);
           }
         }
@@ -432,10 +334,8 @@ function render(){
       tbody.appendChild(tr);
     });
   });
-  t.appendChild(tbody);
-  updateStats();
+  t.appendChild(tbody);updateStats();
 }
-
 buildPhaseFilter();buildLegend();render();
 </script>
 </body>
